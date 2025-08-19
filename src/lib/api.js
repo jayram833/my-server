@@ -1,4 +1,4 @@
-const API = import.meta.env.VITE_API_URL || 'http://localhost:4000';
+const API = import.meta.env.VITE_API_URL || 'https://my-server-s0lj.onrender.com';
 
 async function request(path, opts = {}) {
     const res = await fetch(`${API}${path}`, {
@@ -32,3 +32,27 @@ export const api = {
     listPosts: (id, limit = 100) => request(`/api/endpoints/${id}/posts?limit=${limit}`),
     clearPosts: (id) => request(`/api/endpoints/${id}/clear`, { method: 'POST' })
 };
+
+
+
+fetch("https://my-server-s0lj.onrender.com/api/endpoints", {
+    "headers": {
+        "accept": "*/*",
+        "accept-language": "en-IN,en-US;q=0.9,en;q=0.8,mr-IN;q=0.7,mr;q=0.6,en-GB;q=0.5",
+        "cache-control": "no-cache",
+        "content-type": "application/json",
+        "pragma": "no-cache",
+        "priority": "u=1, i",
+        "sec-ch-ua": "\"Not)A;Brand\";v=\"8\", \"Chromium\";v=\"138\", \"Google Chrome\";v=\"138\"",
+        "sec-ch-ua-mobile": "?0",
+        "sec-ch-ua-platform": "\"macOS\"",
+        "sec-fetch-dest": "empty",
+        "sec-fetch-mode": "cors",
+        "sec-fetch-site": "cross-site"
+    },
+    "referrer": "http://localhost:5173/",
+    "body": null,
+    "method": "GET",
+    "mode": "cors",
+    "credentials": "omit"
+});

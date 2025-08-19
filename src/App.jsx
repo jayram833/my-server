@@ -74,7 +74,7 @@ export default function App() {
   };
 
   const copyCurl = async (ep) => {
-    const base = (import.meta.env.VITE_API_URL || 'http://localhost:4000');
+    const base = (import.meta.env.VITE_API_URL || ' https://my-server-s0lj.onrender.com');
     const curl = ep.method === 'GET'
       ? `curl -X GET ${base}${ep.path}`
       : `curl -X POST ${base}${ep.path} -H "Content-Type: application/json" -d '{"example":123}'`;
