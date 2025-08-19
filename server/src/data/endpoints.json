@@ -1,0 +1,38 @@
+[
+  {
+    "id": "8fd56e33-98cb-47c2-81a3-92106d1a51be",
+    "method": "GET",
+    "path": "/todos",
+    "getResponse": {
+      "id": "1",
+      "todo": "go to gym"
+    },
+    "enabled": true,
+    "createdAt": "2025-08-19T12:53:42.355Z"
+  },
+  {
+    "id": "8d5609e5-1603-49d7-b1b4-b5dde72c27ea",
+    "method": "GET",
+    "path": "/transactions",
+    "getResponse": [
+      {
+        "id": 1,
+        "type": "expense",
+        "category": "Food",
+        "amount": 500,
+        "date": "2025-08-17",
+        "note": "Dinner at restaurant"
+      },
+      {
+        "id": 2,
+        "type": "income",
+        "category": "Salary",
+        "amount": 40000,
+        "date": "2025-08-01",
+        "note": "Monthly salary"
+      }
+    ],
+    "enabled": true,
+    "createdAt": "2025-08-19T12:59:02.264Z"
+  }
+]
